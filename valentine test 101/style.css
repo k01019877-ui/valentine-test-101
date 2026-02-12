@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  overflow: hidden;
+}
+
+.screen {
+  height: 100vh;
+  background: pink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Card Screen */
+#cardScreen {
+  height: 100vh;
+  background: #ffe6f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card Pop Effect */
+.card {
+  width: 280px;
+  height: 180px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+  cursor: pointer;
+
+  transform: scale(0);
+  animation: popUp 0.6s forwards;
+}
+
+/* Pop Animation */
+@keyframes popUp {
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Open Animation */
+.card.open {
+  transform: translateY(-200px);
+  opacity: 0;
+  transition: 0.7s;
+}
+
+/* Message */
+.message {
+  margin-top: 30px;
+  text-align: center;
+  padding: 20px;
+}
+
+.message h1 {
+  font-size: 2rem;
+  color: hotpink;
+}
